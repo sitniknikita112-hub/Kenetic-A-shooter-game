@@ -243,6 +243,19 @@ This repository is the **public presentation and documentation space** for Kinet
 
 Its purpose is to explain the concept, design pillars, planned features, technical direction, and development status. It may grow to include public development notes, selected screenshots, concept art, and technical documentation when those materials are ready to share.
 
+## Documentation
+
+The public documentation is organized by topic:
+
+| Document | Contents |
+|---|---|
+| [Gameplay and Game Modes](docs/GAMEPLAY-AND-MODES.md) | Factions, match flow, planned modes, weapons, maps, bots, and mobile controls. |
+| [Technical Overview](docs/TECHNICAL-OVERVIEW.md) | Client and backend direction, multiplayer, LAN, data integrity, reliability, and security principles. |
+| [Development Roadmap](docs/DEVELOPMENT-ROADMAP.md) | Directional development phases, priorities, and evidence-based completion criteria. |
+| [Project Status](docs/PROJECT-STATUS.md) | Transparent distinction between documented plans and implementation verified by public materials. |
+
+These documents describe the intended direction and known public status. They should not be interpreted as proof that planned systems are already implemented.
+
 ## Project updates
 
 Public updates can be added here as the project reaches verifiable milestones. Planned documentation topics include:
