@@ -257,6 +257,7 @@ The public documentation is organized by topic:
 | [Technical Overview](docs/TECHNICAL-OVERVIEW.md) | Client and backend direction, multiplayer, LAN, data integrity, reliability, and security principles. |
 | [Development Roadmap](docs/DEVELOPMENT-ROADMAP.md) | Directional development phases, priorities, and evidence-based completion criteria. |
 | [Project Status](docs/PROJECT-STATUS.md) | Transparent distinction between documented plans and implementation verified by public materials. |
+| [Visual Gallery](docs/VISUAL-GALLERY.md) | Project banner and index for faction, weapon, UI, and map visuals. |
 
 These documents describe the intended direction and known public status. They should not be interpreted as proof that planned systems are already implemented.
 
