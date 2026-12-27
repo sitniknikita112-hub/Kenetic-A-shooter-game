@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">KineticStrike — Tactical FPS for Mobile</title>
+<desc id="desc">Original dark graphite and red project banner with an abstract angular K emblem and tactical environment silhouettes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b0f"/><stop offset=".58" stop-color="#171a20"/><stop offset="1" stop-color="#08090c"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff594d"/><stop offset="1" stop-color="#9c1720"/></linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#69717c" stop-opacity=".55"/><stop offset="1" stop-color="#252a32" stop-opacity=".15"/></linearGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#aab1bc" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d9dde4" opacity=".14"/></pattern>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
+<path d="M0 0H310L175 520H0Z" fill="#a51e29" opacity=".13"/><path d="M0 0H90L0 310Z" fill="url(#red)" opacity=".8"/>
+<path d="M1260 0H1600V520H1390Z" fill="#262b34"/><path d="M1280 520 1450 0H1600V520Z" fill="#11151b"/>
+<g fill="url(#steel)" stroke="#858d98" stroke-opacity=".32" stroke-width="2">
+  <path d="M1190 345V225l72-55 70 55v120Z"/><path d="M1332 345V190l92-72 92 72v155Z"/>
+  <path d="M1262 225h140v120h-140z"/><path d="M1424 190h92v155h-92z"/>
+  <path d="M1210 345v-54h34v54M1360 345v-76h36v76M1450 345v-92h34v92"/>
+  <path d="M1120 345h480v32h-480z"/>
+</g>
+<g fill="none" stroke="#e0e4ea" stroke-opacity=".16" stroke-width="2"><path d="M1120 377 1290 210M1210 377l170-167M1330 377l170-167"/></g>
+<rect x="0" y="0" width="1600" height="520" fill="url(#dots)"/>
+<g transform="translate(95 125)">
+  <path d="M0 0h54L18 112h-54z" fill="url(#red)"/><path d="M62 0h54L62 75l65 37H62L0 76Z" fill="#e8ebef"/><path d="M20 130h118" stroke="#e04443" stroke-width="7"/>
+</g>
+<text x="260" y="225" fill="#f3f4f6" font-family="Arial,Helvetica,sans-serif" font-size="106" font-weight="800" letter-spacing="3">KINETIC<tspan fill="#ed4548">STRIKE</tspan></text>
+<text x="268" y="292" fill="#c6cbd3" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" letter-spacing="12">TACTICAL FPS FOR MOBILE</text>
+<path d="M265 330H1030" stroke="#e04443" stroke-width="3" opacity=".9"/>
+<text x="268" y="390" fill="#aeb5bf" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="5">PLAY  •  COMPETE  •  IMPROVE</text>
+<g transform="translate(95 385)" fill="#f0f2f5" opacity=".85"><path d="M0 0h9v42H0zM20 0h9v42h-9zM40 0h9v42h-9z"/></g>
+<text x="1510" y="480" text-anchor="end" fill="#d5d9df" opacity=".65" font-family="monospace" font-size="16" letter-spacing="3">PROJECT CONCEPT / 2026</text>
+</svg>
