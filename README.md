@@ -9,6 +9,7 @@
 [![Status](https://img.shields.io/badge/status-in%20development-red?style=flat-square)](#development-status)
 [![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android%20%7C%20PC-222222?style=flat-square)](#platforms)
 [![Engine](https://img.shields.io/badge/engine-Unity%206-black?style=flat-square&logo=unity)](#technology-direction)
+[![Project](https://img.shields.io/badge/type-independent%20game%20project-333333?style=flat-square)](#about-the-project)
 
 </div>
 
@@ -16,11 +17,22 @@
 
 ## About the project
 
-**KineticStrike** is an independent, mobile-first first-person shooter in development. The project is focused on competitive tactical gameplay, responsive controls, team coordination, and a distinctive visual identity.
+**KineticStrike** is an independent, mobile-first first-person shooter in development. It is being designed around competitive tactical gameplay, responsive controls, team coordination, and a distinct visual identity.
 
-The design direction combines round-based objective combat, weapon variety, player customization, and competitive systems. The goal is to create a skill-focused FPS experience designed primarily for mobile devices.
+The project combines round-based objective combat with smaller competitive formats, a broad weapon roster, cosmetic customization, and long-term player identity systems. The primary design target is mobile, with PC intended for internal development and testing.
 
-> **Project status:** KineticStrike is in development and is not currently a released game. This repository describes the project's vision and planned direction. Not every feature described here is implemented or available.
+> **Important:** KineticStrike is not a released game. This page describes the current project vision and planned direction. Features listed as planned are not claims of completed or playable functionality. Design details may change as systems are prototyped and tested.
+
+## Design pillars
+
+| Pillar | Direction |
+|---|---|
+| Skill first | Aim, positioning, timing, awareness, and decision-making should matter. |
+| Tactical teamwork | Players should coordinate roles, routes, and objective play. |
+| Mobile-native | Controls and interface must be designed for touchscreens, not simply copied from PC. |
+| Competitive integrity | No direct pay-to-win advantages. |
+| Clear feedback | Combat, sound, interface, and match state should communicate useful information. |
+| Original identity | Distinctive art direction, maps, names, and progression systems. |
 
 ## Core gameplay
 
@@ -29,22 +41,36 @@ Matches are built around two opposing factions:
 - **T — Attack:** take control of objectives and complete attacking tasks.
 - **CT — Defense:** protect objectives and stop the opposing team.
 
-The intended combat experience emphasizes accuracy, positioning, timing, communication, and tactical decision-making.
+The intended combat experience emphasizes accuracy, positioning, timing, communication, utility usage, and tactical decision-making.
+
+### Match structure
+
+The main competitive direction is a round-based objective mode:
+
+1. Teams are assigned attacking and defending roles.
+2. The attacking side attempts to complete the objective.
+3. The defending side tries to prevent the objective or stop its completion.
+4. The round resolves according to the mode's win conditions.
+5. The match continues through a series of rounds.
+
+The exact round count, economy values, timers, and win conditions require in-game balancing and are not declared final here.
 
 ## Planned game modes
 
 | Mode | Format | Concept |
 |---|---:|---|
-| Shutdown | Team-based | Plant-and-defuse objective gameplay |
-| Duo | 2 players | Team-focused competitive format |
-| Team Deathmatch | Teams | Direct team-versus-team combat |
-| Escalation | Teams | Weapon-progression combat |
-| Duels | 1v1 / 2v2 | Small-scale competitive matches |
-| Practice | Solo / training | Non-ranked practice environment |
+| Shutdown | Team-based | Core plant-and-defuse objective mode. |
+| Ranked Shutdown | Team-based | Rated version of the objective mode. |
+| Duo | 2 players | Small-team competitive format. |
+| Ranked Duo | 2 players | Rated Duo matches. |
+| Team Deathmatch | Teams | Direct team-versus-team combat. |
+| Escalation | Teams | Combat built around weapon progression. |
+| Duels | 1v1 / 2v2 | Compact competitive encounters on purpose-built arenas. |
+| Practice | Solo / training | A non-ranked environment for learning and testing. |
 
-Mode rules and availability may change during development.
+Mode rules, map pools, and availability may change during development.
 
-## Weapons and customization
+## Weapons and equipment
 
 The planned weapon categories include:
 
@@ -57,21 +83,96 @@ The planned weapon categories include:
 - Melee weapons
 - Tactical grenades
 
-Cosmetic customization is planned for weapons and other visual items.
+Weapon design is intended to give each category a clear gameplay role. Balance should be based on practical performance, handling, map context, and competitive testing rather than cosmetic rarity.
 
-**Competitive principle:** no pay-to-win advantages. Purchases should not provide direct competitive power.
+### Cosmetic customization
 
-## Competitive systems
+Cosmetic items are planned to support player expression without changing competitive power. The intended direction includes weapon finishes and other visual items.
 
-The project direction includes:
+**Competitive principle:** paid content must not provide direct gameplay advantages.
 
-- Original rank and rating systems.
-- Player profiles and match statistics.
-- Match history and achievements.
-- Skill-focused matchmaking.
-- Competitive maps with distinct tactical layouts.
+## Maps and level design
 
-These systems are design goals and remain subject to implementation and testing.
+Maps are intended to support readable tactical decisions rather than purely visual complexity.
+
+Key design goals:
+
+- Distinct routes and meaningful choices between them.
+- Clear objective areas and recognizable landmarks.
+- Useful cover and carefully considered sightlines.
+- Space for coordinated team movement and counterplay.
+- Layouts adapted to the scale and readability of mobile play.
+- Performance-conscious environment construction.
+
+The project may explore different map themes and layouts. References to other FPS titles are used only as broad genre inspiration; KineticStrike aims to use original layouts, names, art, and assets.
+
+## Player identity and competitive systems
+
+The planned account and player systems include:
+
+- Player profiles.
+- Original rank and rating structure.
+- Match statistics and match history.
+- Achievements.
+- Matchmaking-oriented competitive data.
+
+The design direction separates competitive identity from gameplay power. Any account level or experience system should be cosmetic or informational and must not create pay-to-win advantages.
+
+## Multiplayer direction
+
+Reliable multiplayer is a major engineering priority.
+
+Planned areas of work include:
+
+- Online matchmaking foundations.
+- Private player-hosted rooms.
+- Local network (LAN) play using local network connectivity.
+- Match-state synchronization and validation.
+- Connection failure handling and recovery.
+- Clear separation between ranked and non-ranked match rules.
+
+LAN is an important project priority. The intended direction is to let players on a compatible local network connect through local network information, without relying on dedicated LAN servers.
+
+Networking architecture, supported player counts, host migration, and platform-specific restrictions still require implementation and validation. This page does not claim that multiplayer is already operational.
+
+## Bots and practice
+
+Bots are planned primarily as a non-ranked feature to support practice and help fill non-ranked sessions when human players are unavailable.
+
+The intended approach is to provide adjustable or adaptive challenge while keeping ranked competition focused on human players. Bot behavior, difficulty scaling, and replacement rules will need testing to avoid unfair or unpredictable matches.
+
+## Mobile controls and accessibility
+
+Mobile input is a core part of the design, not an afterthought.
+
+Planned control options include:
+
+- Configurable button positions and sizes.
+- Adjustable button transparency.
+- Customizable sensitivity.
+- Multiple control layouts or presets.
+- Crosshair customization.
+- Interface scaling and readability options.
+- Clear audio and visual feedback for important combat events.
+
+The objective is to support different play styles and device sizes while keeping controls responsive and consistent.
+
+## Audio and visual direction
+
+KineticStrike targets a grounded, realistic tactical FPS presentation.
+
+The visual direction prioritizes:
+
+- Believable character proportions.
+- Modern tactical equipment.
+- Detailed but performance-aware environments.
+- Readable weapon and combat feedback.
+- Consistent first-person weapon presentation.
+- A coherent interface and visual language.
+
+Audio is intended to support both atmosphere and gameplay awareness, including weapon feedback, environmental sound, interface cues, and spatial information.
+
+The project aims to establish its own identity rather than reproduce another game's protected assets, maps, characters, interface, or branding.
 
 ## Platforms
 
@@ -81,7 +182,7 @@ These systems are design goals and remain subject to implementation and testing.
 | Android | Primary target |
 | PC | Internal development and testing |
 
-Mobile performance, input flexibility, and interface readability are key engineering considerations.
+Mobile performance, thermal behavior, input flexibility, aspect-ratio support, and interface readability are important engineering considerations. Final device requirements have not yet been announced.
 
 ## Technology direction
 
@@ -98,38 +199,61 @@ The current technical direction includes:
 | Cloudflare D1 | Planned relational data storage |
 | TypeScript | Planned backend implementation |
 
-Technology choices and package versions may evolve as the project develops.
+Technology choices, package versions, and service boundaries may evolve as the project develops. Backend services are intended to remain separate from client-side game authority for sensitive account and economy operations.
 
 ## Development priorities
 
+The current high-level priorities are:
+
 1. Establish reliable gameplay and match-state foundations.
-2. Build responsive, configurable mobile controls.
-3. Develop networking and local-network multiplayer foundations.
-4. Implement and validate competitive game modes.
-5. Optimize performance for supported mobile devices.
-6. Establish consistent visual, animation, and audio direction.
+2. Prototype core movement, combat, and weapon handling.
+3. Build responsive, configurable mobile controls.
+4. Develop networking and local-network multiplayer foundations.
+5. Implement and validate the core objective mode.
+6. Establish bot and practice workflows for non-ranked play.
+7. Optimize performance for supported mobile devices.
+8. Develop maps, character assets, animation, interface, and audio.
+9. Add account, statistics, and competitive systems after their foundations are stable.
 
-## Visual direction
+This is a directional priority list, not a release schedule.
 
-KineticStrike targets a grounded, realistic tactical FPS presentation.
+## Engineering principles
 
-The visual direction prioritizes believable character proportions, modern tactical equipment, detailed environments, readable combat feedback, and a consistent interface.
+KineticStrike is intended to be developed with an emphasis on maintainability and predictable behavior:
 
-The project aims to establish its own identity rather than reproduce another game's protected assets, maps, or branding.
-
-## Project structure
-
-This repository is a **public project presentation and documentation space**. It is separate from the private game-development repository and does not represent the complete game source code.
-
-Its purpose is to communicate the concept, planned features, technical direction, and development status of KineticStrike.
+- Preserve existing functionality when refactoring.
+- Validate match-state transitions and important gameplay rules.
+- Handle disconnects, invalid state, and failed requests explicitly.
+- Keep authoritative account and economy operations on trusted backend services.
+- Profile performance on target mobile hardware.
+- Test edge cases before treating a system as production-ready.
+- Document important architectural decisions and known limitations.
 
 ## Development status
 
 **In development.**
 
-KineticStrike is an ongoing independent project. Gameplay systems, content, and technical implementation are subject to iteration, testing, and revision.
+KineticStrike is an ongoing independent project. Gameplay systems, content, and technical implementation are subject to prototyping, iteration, testing, and revision.
 
-No public release date has been announced.
+No public release date has been announced. Feature descriptions on this page should be read as project direction unless explicitly marked otherwise in future development updates.
+
+## Repository purpose
+
+This repository is the **public presentation and documentation space** for KineticStrike. It is separate from the private game-development repository and does not contain the complete game source code.
+
+Its purpose is to explain the concept, design pillars, planned features, technical direction, and development status. It may grow to include public development notes, selected screenshots, concept art, and technical documentation when those materials are ready to share.
+
+## Project updates
+
+Public updates can be added here as the project reaches verifiable milestones. Planned documentation topics include:
+
+- Development logs and milestone notes.
+- Gameplay and interface previews.
+- Original character and environment concepts.
+- Technical architecture summaries.
+- Confirmed changes to modes and systems.
+
+Only verified project progress should be presented as completed work.
 
 ---
 
